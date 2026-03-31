@@ -1,2 +1,8 @@
-# -personal-finance-dashboard
-Personal Finance Dashboard in Power BI
+# Personal Finance Dashboard
+Built with Power BI and Excel.
+
+## What it shows:
+- Total Income
+- Total Expenses  
+- Savings
+- Spending by Category
